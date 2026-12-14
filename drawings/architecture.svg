@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+<rect width="1000" height="520" fill="#fff"/><style>.t{font: bold 28px Arial;fill:#142033}.h{font:bold 18px Arial;fill:#142033}.s{font:14px Arial;fill:#334155}.b{fill:#f1f5f9;stroke:#334155;stroke-width:2;rx:12}.a{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#m)}</style>
+<defs><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L0 6L9 3z" fill="#475569"/></marker></defs>
+<text x="40" y="48" class="t">AGRISEED — functional architecture</text>
+<rect class="b" x="40" y="130" width="180" height="95"/><text class="h" x="58" y="165">Mission interface</text><text class="s" x="58" y="192">Track • distance • validity</text>
+<rect class="b" x="290" y="130" width="190" height="95"/><text class="h" x="310" y="165">Payload controller</text><text class="s" x="310" y="192">Spacing • interlocks • log</text>
+<rect class="b" x="560" y="80" width="180" height="95"/><text class="h" x="580" y="115">Actuator + meter</text><text class="s" x="580" y="142">Replaceable disc</text>
+<rect class="b" x="560" y="250" width="180" height="95"/><text class="h" x="580" y="285">Passage detector</text><text class="s" x="580" y="312">Optical event sensing</text>
+<rect class="b" x="810" y="165" width="150" height="95"/><text class="h" x="830" y="200">Seed outlet</text><text class="s" x="830" y="227">Delivery passage</text>
+<path class="a" d="M220 177H285"/><path class="a" d="M480 160H555"/><path class="a" d="M650 175V245"/><path class="a" d="M740 295H780V212H805"/>
+<text x="40" y="440" class="s">Concept only: aircraft flight controller remains independent and authoritative for flight safety.</text>
+<text x="40" y="466" class="s">Detector confirms passage through its sensing zone, not final ground deposition.</text></svg>
