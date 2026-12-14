@@ -1,0 +1,12 @@
+Item,Qty,Specification target,Notes
+UAV platform,1,Payload capacity verified with payload mass,Use compliant aircraft and approved operating conditions
+Seed hopper,1,Removable agri-safe polymer or aluminium,Material chosen for seed and cleaning needs
+Metering disc set,2-4,Seed-specific pocket geometry,Do not finalise before seed measurements
+Geared actuator,1,Torque and stall current measured,Include current limiting
+Optical sensor,1,Modulated IR or slot sensor,Test under dust and sunlight
+Payload controller,1,MCU with watchdog,Not a flight controller
+Motor driver,1,Voltage/current matched to actuator,Include thermal margin
+DC/DC converter,1,Input/output matched to battery and electronics,EMI filtering required
+Fuse and wiring,1 set,Current-rated with strain relief,Protect power rail
+Mounting frame,1,Vibration-resistant and CG-safe,Verify structural load
+Fasteners,1 set,Appropriate grade and locking method,Check vibration loosening
